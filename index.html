@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorteo</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="contenedor-padre">
+        <div class="container">
+        <h2 class="titulo">🎲😈 Sorteo de alumnos </h2>
+
+        <div class="resultado-box">
+            <p class="placeholder-txt" id="placeholder">
+                Aún no se sorteó ningún alumno
+            </p>
+
+            <p class="loading" id="loading">Sorteando...</p>
+
+            <span class="etiqueta" id="lbl-numero">Número</span>
+            <span class="numero-sorteado" id="numero">0</span>
+
+            <span class="etiqueta" id="lbl-nombre">Alumno:</span>
+            <span class="nombre-alumno" id="nombre"></span>
+        </div>
+
+        <button class="btn-sortear" onclick="sortear()">
+            Sortear alumno
+        </button>
+
+    </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,138 @@
+:root {
+    --primary: #6366f1;
+    --secondary: #8b5cf6;
+    --bg: #0f172a;
+    --card: rgba(255, 255, 255, 0.05);
+    --text: #e2e8f0;
+    --subtext: #94a3b8;
+    --border: rgba(255, 255, 255, 0.1);
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: var(--text);
+}
+
+.contenedor-padre{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    height: 100vh;
+}
+
+.container {
+    padding: 2rem;
+
+    text-align: center;
+}
+
+.titulo {
+    font-size: 26px;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.subtitulo {
+    font-size: 14px;
+    color: var(--subtext);
+    margin-bottom: 2rem;
+}
+
+.resultado-box {
+    background: var(--card);
+    border: 1px solid var(--border);
+    backdrop-filter: blur(10px);
+    border-radius: 16px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    min-height: 160px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.placeholder-txt {
+    font-size: 15px;
+    color: var(--subtext);
+}
+
+
+.loading {
+    display: none;
+    font-size: 16px;
+    color: var(--primary);
+    animation: parpadeo 1s infinite;
+}
+
+@keyframes parpadeo {
+    0% { opacity: 0.3; }
+    50% { opacity: 1; }
+    100% { opacity: 0.3; }
+}
+
+.numero-sorteado {
+    font-size: 64px;
+    font-weight: bold;
+    color: white;
+    display: none;
+    animation: aparecer 0.5s ease;
+}
+
+.nombre-alumno {
+    font-size: 20px;
+    font-weight: 500;
+    display: none;
+    animation: aparecer 0.5s ease;
+}
+
+.etiqueta {
+    font-size: 12px;
+    color: var(--subtext);
+    letter-spacing: 1px;
+    display: none;
+}
+
+.btn-sortear {
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    border: none;
+    border-radius: 10px;
+    padding: 12px 40px;
+    font-size: 16px;
+    font-weight: 500;
+    color: white;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-sortear:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(99, 102, 241, 0.4);
+}
+
+.btn-sortear:active {
+    transform: scale(0.97);
+}
+
+.total-txt {
+    font-size: 13px;
+    color: var(--subtext);
+    margin-top: 1rem;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
