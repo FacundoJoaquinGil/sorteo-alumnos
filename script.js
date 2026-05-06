@@ -17,7 +17,6 @@ var alumnos = [
     "Morales, Leandro",
     "Orosco, Lucas Daniel",
     "Osores Vergara, Franco Fabian",
-    "Rivero Arce, Denisse",
     "Rodríguez, Nicolas Alejandro",
     "Santillán, Walter Hernan",
     "Vega, Juan Jose",
@@ -39,7 +38,7 @@ function sortear() {
     let contador = 0;
 
     const intervalo = setInterval(() => {
-        numero.textContent = Math.floor(Math.random() * 22) + 1;
+        numero.textContent = Math.floor(Math.random() * 21) + 1;
         numero.style.display = "block";
         contador++;
     }, 100);
@@ -49,7 +48,7 @@ function sortear() {
 
         loading.style.display = "none";
 
-        const numFinal = Math.floor(Math.random() * 22) + 1;
+        const numFinal = Math.floor(Math.random() * 21) + 1;
         var alumnoFinal = alumnos[numFinal]
 
         numero.textContent = numFinal;
